@@ -1,0 +1,18 @@
+{
+  "description": "saba-zcode-tps-monitor: per-turn performance stats line",
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "process",
+            "command": "node",
+            "args": ["${ZCODE_PLUGIN_ROOT}/hooks/turn-stats.mjs"],
+            "timeoutMs": 8000,
+            "statusMessage": "saba-zcode-tps-monitor: computing stats…"
+          }
+        ]
+      }
+    ]
+  }
+}

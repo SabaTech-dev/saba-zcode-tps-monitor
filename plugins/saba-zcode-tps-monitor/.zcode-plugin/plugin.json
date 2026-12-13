@@ -1,0 +1,23 @@
+{
+  "name": "saba-zcode-tps-monitor",
+  "version": "0.1.0",
+  "description": "Per-turn tok/s, TTFT and usage stats from ZCode's local usage DB: end-of-turn stats line and a /stats report command. Read-only, zero extra model calls.",
+  "description_i18n": {
+    "en": "Per-turn tok/s, TTFT and usage stats from ZCode's local usage DB: end-of-turn stats line and a /stats report command. Read-only, zero extra model calls.",
+    "es": "tok/s, TTFT y uso por turno desde la base de datos local de ZCode: línea de estadísticas al cerrar cada turno y comando /stats. Solo lectura, sin llamadas extra al modelo."
+  },
+  "author": {
+    "name": "SabaTech"
+  },
+  "repository": "https://github.com/SabaTech-dev/saba-zcode-tps-monitor",
+  "license": "Apache-2.0",
+  "keywords": [
+    "tps",
+    "ttft",
+    "stats",
+    "monitor",
+    "usage",
+    "performance"
+  ],
+  "commands": "commands"
+}

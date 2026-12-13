@@ -1,0 +1,17 @@
+{
+  "name": "saba-zcode-tps-marketplace",
+  "description": "SabaTech ZCode plugins: token-rate and usage statistics for the desktop client.",
+  "owner": {
+    "name": "SabaTech"
+  },
+  "plugins": [
+    {
+      "name": "saba-zcode-tps-monitor",
+      "source": "./plugins/saba-zcode-tps-monitor",
+      "description": "Per-turn tok/s, TTFT and usage stats for ZCode: end-of-turn stats line via hook plus a /stats report command. Reads the local usage DB read-only.",
+      "version": "0.1.0",
+      "category": "utilities",
+      "tags": ["tps", "ttft", "stats", "monitor", "usage", "performance"]
+    }
+  ]
+}
